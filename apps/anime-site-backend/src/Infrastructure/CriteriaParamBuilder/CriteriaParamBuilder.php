@@ -13,7 +13,7 @@ abstract class CriteriaParamBuilder
      */
     private array $criteria = [];
     /**
-     * @var array<string,array<array<string,string>>>
+     * @var array<string, array<string, array{type: string|null, nullable: bool}>>
      */
     private static array $propertyMapCache = [];
 

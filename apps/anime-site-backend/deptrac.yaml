@@ -1,0 +1,60 @@
+deptrac:
+  paths:
+    - ./src
+  layers:
+    - name: Domain
+      collectors:
+        - type: classLike
+          value: ^App\\Domain\\.*
+    - name: Application
+      collectors:
+        - type: classLike
+          value: ^App\\Application\\.*
+    - name: Infrastructure
+      collectors:
+        - type: classLike
+          value: ^App\\Infrastructure\\.*
+    - name: Presentation
+      collectors:
+        - type: classLike
+          value: ^App\\Presentation\\.*
+    - name: Config
+      collectors:
+        - type: classLike
+          value: ^App\\Config\\.*
+    - name: Shared
+      collectors:
+        - type: classLike
+          value: ^App\\Exception\\.*
+    - name: External
+      collectors:
+        - type: classLike
+          value: ^(?!App\\).*
+  ruleset:
+    Domain:
+      - Shared
+      - External
+    Application:
+      - Domain
+      - Shared
+      - External
+    Infrastructure:
+      - Domain
+      - Shared
+      - External
+    Presentation:
+      - Application
+      - Domain
+      - Config
+      - Shared
+      - External
+    Config:
+      - Presentation
+      - Application
+      - Infrastructure
+      - Domain
+      - Shared
+      - External
+    Shared:
+      - External
+    External: []

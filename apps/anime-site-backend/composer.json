@@ -42,7 +42,7 @@
     "zircote/swagger-php": "^7.11.0"
   },
   "require-dev": {
-    "deptrac/deptrac": "^3.0",
+    "deptrac/deptrac": "^4.7.2",
     "friendsofphp/php-cs-fixer": "^3.95.32",
     "jangregor/phpstan-prophecy": "^2.3.0",
     "phpmd/phpmd": "^3.0",
@@ -77,11 +77,13 @@
       "@phpstan",
       "@phpcf",
       "@phpmd",
+      "@deptrac",
       "@test"
     ],
     "phpstan": "./vendor/bin/phpstan",
     "phpcf": "./vendor/bin/php-cs-fixer fix ./",
     "phpmd": "./vendor/bin/phpmd analyze ./ --format=text --ruleset=phpmd.xml --suffixes=php --exclude=vendor --exclude=var --exclude=public --exclude=.github --exclude=.logs --exclude=migrations --exclude=generate-criteria-param-builder.php",
+    "deptrac": "./vendor/bin/deptrac --config-file=deptrac.yaml --report-uncovered --fail-on-uncovered",
     "test": "phpunit"
   }
 }

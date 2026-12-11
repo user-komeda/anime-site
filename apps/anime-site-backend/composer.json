@@ -49,7 +49,7 @@
     "phpspec/prophecy-phpunit": "^2.5",
     "phpstan/extension-installer": "^1.4.4",
     "phpstan/phpstan": "^2.4.0",
-    "phpstan/phpstan-doctrine": "^2.1.4",
+    "phpstan/phpstan-doctrine": "^2.1.7",
     "phpunit/phpunit": "^13.5.1",
     "squizlabs/php_codesniffer": "^4.0.4",
     "swagger-api/swagger-ui": "^5.36.0"

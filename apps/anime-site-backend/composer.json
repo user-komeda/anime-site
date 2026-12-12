@@ -39,7 +39,7 @@
     "spiral/roadrunner-http": "^4.2.1",
     "spiral/roadrunner-worker": "^3.8.2",
     "symfony/cache": "^8.2.0",
-    "zircote/swagger-php": "^7.11.0"
+    "zircote/swagger-php": "^7.15.0"
   },
   "require-dev": {
     "deptrac/deptrac": "^4.7.3",

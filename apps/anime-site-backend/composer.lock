@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "3763883c6be17d0812797b327c6c4583",
+    "content-hash": "bf3720f1403c4adfc8750b997e93cab2",
     "packages": [
         {
             "name": "brick/math",
@@ -976,7 +976,8 @@
                 "issues": "https://github.com/php-fig/http-message-util/issues",
                 "source": "https://github.com/php-fig/http-message-util/tree/1.1.5"
             },
-            "time": "2020-11-24T22:02:12+00:00"
+            "time": "2020-11-24T22:02:12+00:00",
+            "published-time": "2020-11-24T22:02:59+00:00"
         },
         {
             "name": "google/protobuf",
@@ -2036,7 +2037,8 @@
                 "issues": "https://github.com/ralouphie/getallheaders/issues",
                 "source": "https://github.com/ralouphie/getallheaders/tree/develop"
             },
-            "time": "2019-03-08T08:55:37+00:00"
+            "time": "2019-03-08T08:55:37+00:00",
+            "published-time": "2019-03-08T09:01:32+00:00"
         },
         {
             "name": "ramsey/collection",
@@ -2885,7 +2887,8 @@
                 "issues": "https://github.com/slimphp/Slim-Psr7/issues",
                 "source": "https://github.com/slimphp/Slim-Psr7/tree/1.8.2"
             },
-            "time": "2026-12-07T16:28:07+00:00"
+            "time": "2026-12-07T16:28:07+00:00",
+            "published-time": "2026-12-07T16:49:37+00:00"
         },
         {
             "name": "slim/slim",

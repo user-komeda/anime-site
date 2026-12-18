@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a1719c441730ac06915b97ba4d5970c8",
+    "content-hash": "cdb409a39d92b2727d833484659222b0",
     "packages": [
         {
             "name": "brick/math",
@@ -1021,7 +1021,8 @@
             "support": {
                 "source": "https://github.com/protocolbuffers/protobuf-php/tree/v5.36.2"
             },
-            "time": "2026-09-17T15:56:42+00:00"
+            "time": "2026-09-17T15:56:42+00:00",
+            "published-time": "2026-09-17T15:56:48+00:00"
         },
         {
             "name": "laravel/serializable-closure",
@@ -2561,7 +2562,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-02T08:03:34+00:00"
+            "time": "2026-12-02T08:03:34+00:00",
+            "published-time": "2026-12-02T08:03:47+00:00"
         },
         {
             "name": "roadrunner/goridge",
@@ -2710,7 +2712,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-03T05:51:36+00:00"
+            "time": "2026-12-03T05:51:36+00:00",
+            "published-time": "2026-12-03T05:51:58+00:00"
         },
         {
             "name": "roadrunner/worker",
@@ -3059,16 +3062,16 @@
         },
         {
             "name": "spiral/roadrunner-http",
-            "version": "v4.2.1",
+            "version": "v4.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/roadrunner-php/http.git",
-                "reference": "8aef71907057d076f132484b32fe6178c370a73d"
+                "reference": "3f2725bf3dd9d0255e6a5da84bc0f73b695796d7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/roadrunner-php/http/zipball/8aef71907057d076f132484b32fe6178c370a73d",
-                "reference": "8aef71907057d076f132484b32fe6178c370a73d",
+                "url": "https://api.github.com/repos/roadrunner-php/http/zipball/3f2725bf3dd9d0255e6a5da84bc0f73b695796d7",
+                "reference": "3f2725bf3dd9d0255e6a5da84bc0f73b695796d7",
                 "shasum": ""
             },
             "require": {
@@ -3157,7 +3160,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-10-19T08:38:20+00:00"
+            "time": "2026-12-14T14:57:31+00:00",
+            "published-time": "2026-12-14T14:57:47+00:00"
         },
         {
             "name": "symfony/cache",
@@ -4180,7 +4184,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-05T12:29:41+00:00"
+            "time": "2026-12-05T12:29:41+00:00",
+            "published-time": "2026-12-05T15:40:21+00:00"
         },
         {
             "name": "symfony/polyfill-php85",

@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "8696ae7478c5692153b5f9b745dcad30",
+    "content-hash": "bb077877f1e7ebb976621da4cdd56329",
     "packages": [
         {
             "name": "brick/math",
@@ -3063,16 +3063,16 @@
         },
         {
             "name": "spiral/roadrunner-http",
-            "version": "v4.2.2",
+            "version": "v4.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/roadrunner-php/http.git",
-                "reference": "3f2725bf3dd9d0255e6a5da84bc0f73b695796d7"
+                "reference": "342b518ff1204c1ddf093af1b399dfaf030190b4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/roadrunner-php/http/zipball/3f2725bf3dd9d0255e6a5da84bc0f73b695796d7",
-                "reference": "3f2725bf3dd9d0255e6a5da84bc0f73b695796d7",
+                "url": "https://api.github.com/repos/roadrunner-php/http/zipball/342b518ff1204c1ddf093af1b399dfaf030190b4",
+                "reference": "342b518ff1204c1ddf093af1b399dfaf030190b4",
                 "shasum": ""
             },
             "require": {
@@ -3086,23 +3086,30 @@
                 "symfony/polyfill-php83": "^1.29"
             },
             "require-dev": {
+                "bamarni/composer-bin-plugin": "^1.8",
                 "jetbrains/phpstorm-attributes": "^1.0",
                 "llm/skills": "^1.14",
                 "mockery/mockery": "^1.6.12",
                 "nyholm/psr7": "^1.3",
                 "roxblnfk/unpoly": "^1.8",
-                "spiral/code-style": "^2.3.1",
                 "spiral/dumper": "^3.3",
                 "symfony/process": "^6.2 || ^7.0",
+                "testo/bridge-infection": "^0.1.9",
                 "testo/bridge-mockery": "^0.1.2",
-                "testo/testo": "^0.10.55",
-                "vimeo/psalm": "^6 || ^7"
+                "testo/testo": "^0.10.55"
             },
             "suggest": {
                 "ext-protobuf": "Provides Protocol Buffers support. Without it, performance will be lower.",
                 "roadrunner/cli": "Provides RoadRunner installation and management CLI tools"
             },
             "type": "library",
+            "extra": {
+                "bamarni-bin": {
+                    "bin-links": true,
+                    "forward-command": false,
+                    "target-directory": "vendor-bin"
+                }
+            },
             "autoload": {
                 "psr-4": {
                     "Spiral\\RoadRunner\\Http\\": "src"
@@ -3149,7 +3156,7 @@
                 "worker"
             ],
             "support": {
-                "chat": "https://discord.gg/V6EK4he",
+                "chat": "https://discord.gg/spiralphp",
                 "docs": "https://docs.roadrunner.dev/docs/http/http",
                 "forum": "https://forum.roadrunner.dev/",
                 "issues": "https://github.com/roadrunner-server/roadrunner/issues",
@@ -3161,8 +3168,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-14T14:57:31+00:00",
-            "published-time": "2026-12-14T14:57:47+00:00"
+            "time": "2026-12-16T12:14:45+00:00",
+            "published-time": "2026-12-16T12:14:58+00:00"
         },
         {
             "name": "symfony/cache",

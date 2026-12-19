@@ -1006,44 +1006,44 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@turbo/darwin-64@npm:2.11.14":
-  version: 2.11.14
-  resolution: "@turbo/darwin-64@npm:2.11.14"
+"@turbo/darwin-64@npm:2.11.15":
+  version: 2.11.15
+  resolution: "@turbo/darwin-64@npm:2.11.15"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@turbo/darwin-arm64@npm:2.11.14":
-  version: 2.11.14
-  resolution: "@turbo/darwin-arm64@npm:2.11.14"
+"@turbo/darwin-arm64@npm:2.11.15":
+  version: 2.11.15
+  resolution: "@turbo/darwin-arm64@npm:2.11.15"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@turbo/linux-64@npm:2.11.14":
-  version: 2.11.14
-  resolution: "@turbo/linux-64@npm:2.11.14"
+"@turbo/linux-64@npm:2.11.15":
+  version: 2.11.15
+  resolution: "@turbo/linux-64@npm:2.11.15"
   conditions: (os=android | os=linux) & cpu=x64
   languageName: node
   linkType: hard
 
-"@turbo/linux-arm64@npm:2.11.14":
-  version: 2.11.14
-  resolution: "@turbo/linux-arm64@npm:2.11.14"
+"@turbo/linux-arm64@npm:2.11.15":
+  version: 2.11.15
+  resolution: "@turbo/linux-arm64@npm:2.11.15"
   conditions: (os=android | os=linux) & cpu=arm64
   languageName: node
   linkType: hard
 
-"@turbo/windows-64@npm:2.11.14":
-  version: 2.11.14
-  resolution: "@turbo/windows-64@npm:2.11.14"
+"@turbo/windows-64@npm:2.11.15":
+  version: 2.11.15
+  resolution: "@turbo/windows-64@npm:2.11.15"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
 
-"@turbo/windows-arm64@npm:2.11.14":
-  version: 2.11.14
-  resolution: "@turbo/windows-arm64@npm:2.11.14"
+"@turbo/windows-arm64@npm:2.11.15":
+  version: 2.11.15
+  resolution: "@turbo/windows-arm64@npm:2.11.15"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
@@ -1638,7 +1638,7 @@ __metadata:
     concurrently: "npm:10.1.0"
     eslint: "npm:9.39.5"
     eslint-config-prettier: "npm:10.2.0"
-    eslint-config-turbo: "npm:2.11.14"
+    eslint-config-turbo: "npm:2.11.15"
     eslint-import-resolver-typescript: "npm:4.4.6"
     eslint-plugin-import: "npm:2.32.0"
     eslint-plugin-jsx-a11y: "npm:6.10.2"
@@ -2709,15 +2709,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-config-turbo@npm:2.11.14":
-  version: 2.11.14
-  resolution: "eslint-config-turbo@npm:2.11.14"
+"eslint-config-turbo@npm:2.11.15":
+  version: 2.11.15
+  resolution: "eslint-config-turbo@npm:2.11.15"
   dependencies:
-    eslint-plugin-turbo: "npm:2.11.14"
+    eslint-plugin-turbo: "npm:2.11.15"
   peerDependencies:
     eslint: ">6.6.0"
     turbo: ">2.0.0"
-  checksum: 10c0/38f165c7a3a15cec89a684e25d966b5e07f264b5c76e869c5b41dd3227d27d14bfcdc08af150db2c9e328c15bc659b5044215e168f801a2855de05a76c9e0082
+  checksum: 10c0/8b9d066f82cf3ab328a08cd7e9f9843f58a549b787898b2c1bbe4ebeab98b402650edd5e0d95d8767d97d4389930e6523520bdcbea91e1734e5d9a5e70079f8b
   languageName: node
   linkType: hard
 
@@ -2927,15 +2927,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-turbo@npm:2.11.14":
-  version: 2.11.14
-  resolution: "eslint-plugin-turbo@npm:2.11.14"
+"eslint-plugin-turbo@npm:2.11.15":
+  version: 2.11.15
+  resolution: "eslint-plugin-turbo@npm:2.11.15"
   dependencies:
     dotenv: "npm:16.0.3"
   peerDependencies:
     eslint: ">6.6.0"
     turbo: ">2.0.0"
-  checksum: 10c0/62cd0dfbd666ea9dd170966a7f7806d36b5af8ab41e928f291b5f05d785658969d5fbfcf5656364c127b9d526ac910d0345090c0eda05b02ed7a0e6a16f565b8
+  peerDependenciesMeta:
+    eslint:
+      optional: true
+  checksum: 10c0/038c58689df97ee4d2312f06f4fb42717a3266bca38b5370cea8a7911b7b6aa9b6506eb4ae3644c1acb468a4a46f5e8de9f90a028b914db6eb16fa3bf7fc93af
   languageName: node
   linkType: hard
 
@@ -5880,15 +5883,15 @@ __metadata:
   linkType: hard
 
 "turbo@npm:^2.11.13":
-  version: 2.11.14
-  resolution: "turbo@npm:2.11.14"
+  version: 2.11.15
+  resolution: "turbo@npm:2.11.15"
   dependencies:
-    "@turbo/darwin-64": "npm:2.11.14"
-    "@turbo/darwin-arm64": "npm:2.11.14"
-    "@turbo/linux-64": "npm:2.11.14"
-    "@turbo/linux-arm64": "npm:2.11.14"
-    "@turbo/windows-64": "npm:2.11.14"
-    "@turbo/windows-arm64": "npm:2.11.14"
+    "@turbo/darwin-64": "npm:2.11.15"
+    "@turbo/darwin-arm64": "npm:2.11.15"
+    "@turbo/linux-64": "npm:2.11.15"
+    "@turbo/linux-arm64": "npm:2.11.15"
+    "@turbo/windows-64": "npm:2.11.15"
+    "@turbo/windows-arm64": "npm:2.11.15"
   dependenciesMeta:
     "@turbo/darwin-64":
       optional: true
@@ -5904,7 +5907,7 @@ __metadata:
       optional: true
   bin:
     turbo: bin/turbo
-  checksum: 10c0/18e45fa882faa1e63c4b504f84cb471de89d09f6f63510de100480b730859c163d980a4481f416deb63150eea1c11bde6321dc45ae12c99b92af02aa3956952c
+  checksum: 10c0/78a589d54ba4f008be953799dbaee66d69dfdbc5dc498faebfc2b6d9e2aabb116c7ba68da24bc155ec2e4ccad0741b288f7a949f38650c35929ed8ec67dfafd6
   languageName: node
   linkType: hard
 

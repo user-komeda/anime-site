@@ -3,7 +3,7 @@
 # ============================================================
 # base
 # ============================================================
-FROM ghcr.io/user-komeda/docker_php:sha-16edb23@sha256:d83558a19ec43f0208d48d2526aa7264c699a74dd0864c1ec514ca88d0b8809a AS base
+FROM ghcr.io/user-komeda/docker_php:main@sha256:80d7d53c1f6b66c99a36451ab8fbe0b6301206a8c42f79c855c903a9540631ec AS base
 WORKDIR /app
 
 # ============================================================

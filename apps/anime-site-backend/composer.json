@@ -22,7 +22,7 @@
     }
   ],
   "require": {
-    "php": "^8.6.1",
+    "php": "^8.5.14",
     "ext-json": "*",
     "doctrine/dbal": "^4.6.0",
     "doctrine/migrations": "^3.10.0",
